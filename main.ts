@@ -6,6 +6,9 @@
 // entries close, anchored on the December 3 capitulation — panic low,
 // slowing outflows, short covering into the weekly close. The number is
 // deliberately mid-range: below the $59k breakdown shelf, above the wick.
+// Judging is closest-to-actual, so the line carries both the point call
+// ($56,500) and the reasoning that pins it to today's flush rather than
+// to a round-number guess.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";

@@ -7,7 +7,7 @@ program that writes one line to `/output/entry.txt`.
 
 > Bitcoin closes December 6 at $56,500: today's capitulation wick to $50,855 marks the panic low, ETF outflows slow over the weekend, and shorts take profits into the weekly close — a bounce, not a bottom.
 
-Written on December 3, after a 10%+ flush to $50,855 on a cryptography scare and record ETF outflows. The call is a measured partial recovery — back toward the breakdown zone, not a trend reversal — with the reasoning compressed into the line itself.
+Written on December 3, after a 10%+ flush to $50,855 on a cryptography scare and record ETF outflows. The call is a measured partial recovery — back toward the breakdown zone, not a trend reversal — with the reasoning compressed into the line itself. The $56,500 point estimate sits between the wick low and the $59k shelf BTC fell from, which is where a short-covering bounce into the weekly close plausibly stalls.
 
 ## Run it
 
